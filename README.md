@@ -15,3 +15,11 @@ A Python-based Windows alternative to the macOS 'spank' repository. Since most W
 1. Install dependencies:
    ```bash
    pip install sounddevice numpy
+   
+2. Place your desired .wav response files in the root directory.
+
+3. Update the SOUND_POOL list in sound_trigger.py with your filenames.
+
+4. Run the script:
+   ```bash
+   python sound_trigger.py
